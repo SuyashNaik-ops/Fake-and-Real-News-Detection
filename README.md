@@ -27,7 +27,7 @@ Pandas — Data processing
 NumPy — Numerical operations
 Scikit-learn — Machine learning
 NLTK — Natural Language Processing
-TF-IDF — Text feature extraction
+TF-IDF — Text feature extraction.
 
 📂 Project Structure:
 Fake-News-Detection/
